@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:39:25.067Z",
-  "lastSuccessfulCollection": "2026-12-31T06:39:25.067Z",
+  "generatedAt": "2026-12-31T19:57:31.686Z",
+  "lastSuccessfulCollection": "2026-12-31T19:57:31.686Z",
   "sources": [
     {
       "name": "github",
       "status": "ok",
-      "count": 38
+      "count": 37
     },
     {
       "name": "hackernews",
@@ -28,15 +28,104 @@
     {
       "name": "trustmrr-discovery",
       "status": "ok",
-      "count": 23
+      "count": 24
     },
     {
       "name": "trustmrr-marketplace",
       "status": "ok",
-      "count": 36
+      "count": 35
     }
   ],
   "cards": [
+    {
+      "id": "p_5d29211b6e2e54ddeed21627",
+      "title": "WBGK.in",
+      "category": "AI",
+      "signalIds": [
+        "s_92cd8796372aeda682941a24"
+      ],
+      "firstSeen": "2026-11-25T16:24:12.301Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "05031d2341f874c767104150",
+      "analysisStatus": "ready",
+      "lastAttemptAt": "2026-12-31T19:59:20.095Z",
+      "analysis": {
+        "title": "YKS/TYT-AYT ve KPSS için Çift Dilli (Türkçe/İngilizce) Deneme ve Konu Anlatım Platformu",
+        "summary": "Türk adaylarına YKS ve KPSS odaklı, çift dilli deneme setleri, konu özetleri ve ilerleme takibi sunan abonelikli web platformu.",
+        "customer": "YKS (TYT/AYT) ve KPSS hazırlayan 17-28 yaş arası lisans/önlisans öğrencileri ve mezunları; yıllık ~2-3 milyon aday potansiyeli.",
+        "problem": "Mevcut kaynaklar ya çok pahalı (özel dershane paketleri), ya da dağınık/tek dilli; adaylar hem konu ezberi hem zaman yönetimi için tek yerde, takip edilebilir bir çözüm bulamıyor.",
+        "turkishAngle": "Türkiye sınav takvimi (YKS, KPSS, ALES, DUS) yıllık döngülüdür; yerel müfredat (MEB/ÖSYM) değişiklikleri anında yansıtılmalı. ÖSYM tarzı optik form okuma, deneme analizi ve 'yanlışlarını analiz et' özelliği yerel ihtiyaçtır. Ödeme: yerel kart/BKM Express/Papara ile aylık/yıllık abonelik.",
+        "features": [
+          "Çift dilli (TR/EN) konu özetleri + YKS/KPSS formatında zamanlı denemeler",
+          "Yanlış/boş/bilinmeyen analizi ve zayıf konu önerileri ile kişiselleştirilmiş çalışma planı",
+          "ÖSYM optik form simülasyonu ve anlık puan hesaplama (ham/net/yerleştirme tahmini)"
+        ],
+        "firstCustomers": [
+          "Üniversite hazırlık/son sınıf öğrenci toplulukları (Discord/Telegram/Instagram) üzerinden ücretsiz deneme paylaşımı",
+          "KPSS/YKS odaklı mikro etkileyiciler (Eğitim YouTuber'ları, çalışma gramı hesapları) ile işbirliği",
+          "Okul/dershane danışmanlık birimleriyle pilot grup (50-100 aday) kurulumu"
+        ],
+        "validation": [
+          "48 saatte: 3 ücretsiz deneme (TYT, AYT, KPSS) PDF/web olarak yayınla; 100 indirme/katılım hedefi",
+          "1 haftada: Basit üyelik + 1 aylık ücretsiz deneme ile 20 kayıt ve en az 5 aktif deneme tamamlama",
+          "2 haftada: İlk ödemeli abonelik (₺99/ay veya ₺299/yıl) hedefi: 3 ödeme"
+        ],
+        "stopCondition": "48 saat sonrası 100 indirme/katılım yoksa veya 2 hafta sonrası 3 ödemeli abonelik oluşmazsa proje durdurulur.",
+        "unknowns": [
+          "İçerik üretim hızı (güncel müfredata uygun soru bankası oluşturma maliyeti)",
+          "SEO/organik trafik kazanım süresi ve CAC (müşteri edinim maliyeti)",
+          "ÖSYM sınav formatı değişikliklerine uyum hızı",
+          "Rekabet: Mevcut büyük platformlar (EBA, Morpa, Dershanem vb.) ile farklılaşma zorluğu"
+        ],
+        "mvpDays": 14,
+        "difficulty": "medium",
+        "builder": {
+          "buyer": "individual",
+          "format": "web",
+          "upfrontUsd": 50,
+          "monthlyUsd": 20,
+          "needsApi": false,
+          "needsPrivateData": false,
+          "needsGpu": false,
+          "basis": "Statik içerik tabanlı web sitesi; alan adı ve basit hosting yeterli. İçerik (test soruları, güncel olaylar) manuel veya hafif otomasyonla toplanır. Ödeme entegrasyonu (Razorpay benzeri yerel sağlayıcı) eklenir. Ölçek: başlangıçta binlerce kullanıcı, CDN ve veritabanı maliyeti düşük. Belirsizlik: İçerik üretim hızı, SEO trafiği kazanımı ve abonelik dönüşüm oranı."
+        }
+      },
+      "analyzedAt": "2026-12-31T19:59:32.868Z",
+      "analyzedFingerprint": "05031d2341f874c767104150",
+      "signals": [
+        {
+          "id": "s_92cd8796372aeda682941a24",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/wbgk",
+          "productUrl": "https://wbgk.in/",
+          "title": "WBGK.in",
+          "description": "Bilingual Bengali and English practice sets, current affairs, and mock tests help candidates prepare for West Bengal and central government competitive exams in one place.\n- Value proposition: Bilingual Bengali and English practice sets, current affairs, and mock tests help candidates prepare for West Bengal and central government competitive exams in one place.\n- Problem solved: Competitive exam candidates need accessible practice materials and a way to track progress, identify weak topics, and prepare for timed exams.\n- Pricing model: Free practice sets and mock tests; WBGK Pass subscriptions: ₹99 for 1 month, ₹299 for 3 months, or ₹399 for 365 days.\n- Target persona: Candidates preparing for West Bengal and central government competitive exams, including WBP and WBPSC exams.\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Estimated ",
+          "category": "AI",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-11-25T16:24:12.301Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 209.00080356450488,
+            "mrrUsd": 0,
+            "totalUsd": 209.45618679093218,
+            "growth30d": 642438.2139915649,
+            "profitMarginReported": null,
+            "foundedAt": "2026-04-08T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T18:22:52.429Z",
+            "paymentProvider": "razorpay",
+            "sourceUrl": "https://trustmrr.com/startup/wbgk"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": 0,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
     {
       "id": "p_4084fb3f34bb2f0feefdef7f",
       "title": "Servyvo",
@@ -422,8 +511,8 @@
         "s_3473c38823634cdb29a94ca3"
       ],
       "firstSeen": "2026-11-03T00:10:17.005Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
-      "fingerprint": "56c30e86415af7dc2b1d7340",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "a3967b6c15493574bd6f1266",
       "analysisStatus": "failed",
       "lastAttemptAt": "2026-12-31T06:40:05.923Z",
       "analysis": {
@@ -473,21 +562,21 @@
           "url": "https://trustmrr.com/startup/directroles",
           "productUrl": "https://directroles.net/",
           "title": "DirectRoles",
-          "description": "Find jobs not on LinkedIn/Indeed. We find jobs posted on company websites.",
+          "description": "Find jobs not on LinkedIn/Indeed. We find jobs posted on company websites.\n- Value proposition: Apply direct. Skip the recruiter.\n- Problem solved: Eliminates staffing agencies and middlemen between job seekers and hiring managers.\n- Target persona: Job seekers\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Team size: 2–5 people\n- Funding: Bootstrapped\n- Estimated user count: 7,488\n- Markets: [Recruiting & HR](https://trustmrr.com/category/recruiting), [SaaS](https://trustmrr.com/category/saas)\n\n",
           "category": "Other",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-11-03T00:10:17.005Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 25726.84,
-            "mrrUsd": 78887.02,
-            "totalUsd": 98204.26,
-            "growth30d": 69.08154091787992,
+            "last30DaysUsd": 25993.7,
+            "mrrUsd": 80110.74,
+            "totalUsd": 98894.91,
+            "growth30d": 67.5094632318115,
             "profitMarginReported": 70,
             "foundedAt": "2026-07-14T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": null,
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T05:51:11.058Z",
             "paymentProvider": "whop",
             "sourceUrl": "https://trustmrr.com/startup/directroles"
           }
@@ -680,7 +769,7 @@
         "s_088aea1b43529c50868dc54c"
       ],
       "firstSeen": "2026-12-23T06:11:12.937Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "ac0e42ecb0d39211558bc541",
       "analysisStatus": "failed",
       "lastAttemptAt": "2026-12-30T19:41:50.422Z",
@@ -735,9 +824,9 @@
           "title": "Notary Ninjas, LLC",
           "description": "Remote Notary and Apostille Services. We provide Remote Notary and Apostille nationwide!\n- Value proposition: We provide remote notary and Apostille Support Nationwide.\n- Problem solved: We have a unique remote notary booking system, which allows users to book a remote notary based on their actual needs.\n- Pricing model: $25 for the first notarial act and $8 for additional notarial acts.\n- Target persona: All users needing a remote notary\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Both)\n- Estimated user count: 1,000\n- Additional info: HIPAA Compliant Server, iPhone App available\n- Markets: [Legal](https://trustmrr.com/category/legal), [Mobile Apps](https://trustmrr.com/category/mobile-apps), [Real Estate](https://trustmrr.com/category/real-estate)\n\n",
           "category": "Other",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-23T06:11:12.937Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 600,
@@ -746,8 +835,8 @@
             "growth30d": 29900,
             "profitMarginReported": null,
             "foundedAt": "2026-04-13T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": "2026-12-30T10:39:21.418Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T16:33:24.351Z",
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/notary-ninjas-llc"
           }
@@ -855,7 +944,7 @@
         "s_b76837a88b38ffce0e801375"
       ],
       "firstSeen": "2026-12-22T00:45:11.147Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "64a2de507568150e5b4443d1",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-28T22:38:20.211Z",
@@ -909,18 +998,18 @@
           "title": "Overglow AI",
           "description": "A Glow Up Coach that helps people create personalized glow-up plans and improve their appearance. - Full source code included - RevenueCat transfer included - AppsFlyer installed and ready for ad camp",
           "category": "Developer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-22T00:45:11.147Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 173.70000000000002,
-            "mrrUsd": 166.44,
+            "mrrUsd": 140.88,
             "totalUsd": 572.91,
             "growth30d": 239.5894428152494,
             "profitMarginReported": 98,
             "foundedAt": "2026-04-07T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/overglow-ai"
@@ -1205,7 +1294,7 @@
       "lastSeen": "2026-12-31T06:39:25.067Z",
       "fingerprint": "482262968615195592197a6a",
       "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-31T06:40:54.546Z",
+      "lastAttemptAt": "2026-12-31T19:58:37.341Z",
       "analysis": {
         "title": "iPhone'da 7 günlük karın antrenmanı ve takvim işaretleme",
         "summary": "Kayıt olmadan çalışan, 7 günlük karın programı veren ve her gün tamamlanan hareketi işaretleyen iOS uygulaması; ilerleme fotoğrafı veya yapay zekâ yok.",
@@ -1513,7 +1602,7 @@
         "s_f096d3afab4335e4a6e38b3d"
       ],
       "firstSeen": "2026-11-01T03:00:52.728Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "1a8da91f6f9012e34ad31e15",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-20T12:32:09.069Z",
@@ -1571,18 +1660,18 @@
           "title": "Aqib Javed",
           "description": "Small, focused Mac apps by Aqib Javed, an indie developer in Karachi. Offload moves apps, their data and big folders to an external drive and links them back so everything still works. Notchet is a cl",
           "category": "Developer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-11-01T03:00:52.728Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 1743.59,
+            "last30DaysUsd": 1754.22,
             "mrrUsd": 4.9,
-            "totalUsd": 2563.15,
-            "growth30d": 282.4480030222261,
+            "totalUsd": 2573.78,
+            "growth30d": 229.3034742100242,
             "profitMarginReported": 85,
             "foundedAt": "2026-09-07T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "polar",
             "sourceUrl": "https://trustmrr.com/startup/aqib-javed"
@@ -1604,10 +1693,10 @@
         "s_566a75d52a864b6d82a00504"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "53a79711f0124162304dff64",
       "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-31T06:41:02.807Z",
+      "lastAttemptAt": "2026-12-31T19:58:47.379Z",
       "signals": [
         {
           "id": "s_566a75d52a864b6d82a00504",
@@ -1617,19 +1706,19 @@
           "title": "Prestige UI",
           "description": "Prestige UI is a library of beautifully animated React components for building premium websites. It helps freelancers, agencies and startups ship polished interface faster, without designing every animation from scratch.\n- Value proposition: Beautifully animated React components and blocks for building premium websites faster\n- Problem solved: Saves developers and agencies from designing and coding polished animations and page sections from scratch.\n- Pricing model: Free ($0, 51 components), All Access ($99 one-time, $129 from January 1)\n- Target persona: Freelance developers, design and dev agencies, startups\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Both)\n- Team size: 1 person\n- Estimated user count: 0\n- Additional info: 159 components, 190 blocks and templates. Built with React, Next.js, TypeScript, Tailwind CSS and Motion. Installs through the shadcn CLI. Commercial and client us",
           "category": "SaaS",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 461.0057812439011,
+            "last30DaysUsd": 560.0057812439011,
             "mrrUsd": 0,
-            "totalUsd": 946.8107186105067,
-            "growth30d": 8.52175685661917,
+            "totalUsd": 1045.8107186105067,
+            "growth30d": 49.01501432313639,
             "profitMarginReported": 99,
             "foundedAt": "2026-09-05T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-30T18:55:00.134Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T13:02:14.232Z",
             "paymentProvider": "polar",
             "sourceUrl": "https://trustmrr.com/startup/prestige-ui"
           }
@@ -1643,6 +1732,52 @@
       "confidence": "low"
     },
     {
+      "id": "p_e2fb408f84434f6fe4ef086a",
+      "title": "HorseWhale",
+      "category": "SaaS",
+      "signalIds": [
+        "s_f59d66f1daa8a96acf0a2cd1"
+      ],
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "b8ede93cb6f6ad61941c5ac9",
+      "analysisStatus": "failed",
+      "lastAttemptAt": "2026-12-31T19:58:59.301Z",
+      "signals": [
+        {
+          "id": "s_f59d66f1daa8a96acf0a2cd1",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/horsewhale",
+          "productUrl": "https://horsewhale.com/",
+          "title": "HorseWhale",
+          "description": "UK & Irish racecards with edge: the money behind every runner, race conditions and market moves, on every meeting, every day.\n- Value proposition: Enhanced racecards for every UK and Irish meeting. Alongside the usual card, members see Money Flow (where the money is going on each runner), Market Pressure, the race conditions, the draw figure, and alerts when the money moves on the horses they follow.\n- Problem solved: Standard racecards show who's running, not what the market is doing. HorseWhale tracks the prices across the bookmakers and the exchange all day, so punters can see which runners are being backed and which are being abandoned before the off.\n- Pricing model: Pro £24.99/month or £249.90/year (every UK and Irish meeting)\n- Target persona: UK and Irish horse racing punters and bettors\n- Audience type: [B",
+          "category": "SaaS",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 158.90510831515533,
+            "mrrUsd": 42.26,
+            "totalUsd": 864.2769757425988,
+            "growth30d": 1151.0510510510508,
+            "profitMarginReported": 0,
+            "foundedAt": "2026-08-04T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T12:01:08.375Z",
+            "paymentProvider": "stripe",
+            "sourceUrl": "https://trustmrr.com/startup/horsewhale"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": null,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
       "id": "p_be2925ce87dc02a39173734b",
       "title": "Hokai",
       "category": "AI",
@@ -1650,7 +1785,7 @@
         "s_c97bdc6f1ec65166041243b6"
       ],
       "firstSeen": "2026-12-16T08:41:11.205Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "5d24c365ac3880bda0915892",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-19T05:24:38.301Z",
@@ -1705,18 +1840,18 @@
           "title": "Hokai",
           "description": "Hokai (hokai.io) helps people choose AI tools. It's an independent directory of AI tools, models, agents, skills, services and companies, plus a library of buyer's guides that rank the options for a s",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-16T08:41:11.205Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 3275,
+            "last30DaysUsd": 3225,
             "mrrUsd": 0,
             "totalUsd": 4642.5,
-            "growth30d": 168.99383983572895,
+            "growth30d": 154.4378698224852,
             "profitMarginReported": 85,
             "foundedAt": "2026-07-22T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/hokai"
@@ -1738,7 +1873,7 @@
         "s_df6bb8ed883519cb98bcf861"
       ],
       "firstSeen": "2026-12-24T06:17:56.793Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "19f62a69e577ab907905808a",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-28T06:53:02.467Z",
@@ -1793,18 +1928,18 @@
           "title": "RankClips",
           "description": "RankClips is an AI-powered video creation platform that helps creators and businesses turn long-form videos into engaging short-form content. It offers AI captions, long-to-shorts conversion, automate",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-24T06:17:56.793Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 479.59,
-            "mrrUsd": 502,
-            "totalUsd": 1726.17,
-            "growth30d": 20.40017071272563,
+            "last30DaysUsd": 477.86,
+            "mrrUsd": 521,
+            "totalUsd": 1743.44,
+            "growth30d": 24.735771847463152,
             "profitMarginReported": 95,
             "foundedAt": "2026-05-02T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "paddle",
             "sourceUrl": "https://trustmrr.com/startup/rankclips"
@@ -1865,52 +2000,6 @@
       "confidence": "low"
     },
     {
-      "id": "p_5d29211b6e2e54ddeed21627",
-      "title": "WBGK.in",
-      "category": "AI",
-      "signalIds": [
-        "s_92cd8796372aeda682941a24"
-      ],
-      "firstSeen": "2026-11-25T16:24:12.301Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
-      "fingerprint": "05031d2341f874c767104150",
-      "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-31T06:41:17.375Z",
-      "signals": [
-        {
-          "id": "s_92cd8796372aeda682941a24",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/wbgk",
-          "productUrl": "https://wbgk.in/",
-          "title": "WBGK.in",
-          "description": "Bilingual Bengali and English practice sets, current affairs, and mock tests help candidates prepare for West Bengal and central government competitive exams in one place.\n- Value proposition: Bilingual Bengali and English practice sets, current affairs, and mock tests help candidates prepare for West Bengal and central government competitive exams in one place.\n- Problem solved: Competitive exam candidates need accessible practice materials and a way to track progress, identify weak topics, and prepare for timed exams.\n- Pricing model: Free practice sets and mock tests; WBGK Pass subscriptions: ₹99 for 1 month, ₹299 for 3 months, or ₹399 for 365 days.\n- Target persona: Candidates preparing for West Bengal and central government competitive exams, including WBP and WBPSC exams.\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Estimated ",
-          "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
-          "firstSeen": "2026-11-25T16:24:12.301Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 159.98347309149233,
-            "mrrUsd": 0,
-            "totalUsd": 160.4388563179196,
-            "growth30d": 245821.2914859651,
-            "profitMarginReported": null,
-            "foundedAt": "2026-04-08T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": "2026-12-31T06:23:19.551Z",
-            "paymentProvider": "razorpay",
-            "sourceUrl": "https://trustmrr.com/startup/wbgk"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
       "id": "p_f84fc5fcf656c92ca1b51e19",
       "title": "Liniqo",
       "category": "AI",
@@ -1918,10 +2007,54 @@
         "s_fcff8abfdf6339a9816576c0"
       ],
       "firstSeen": "2026-12-17T06:01:03.394Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "8aa47ea602be9af94c7c3b95",
-      "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-31T06:41:31.295Z",
+      "analysisStatus": "ready",
+      "lastAttemptAt": "2026-12-31T19:59:36.633Z",
+      "analysis": {
+        "title": "Türk markaları için renk-bilinci isometrik illüstrasyon paketi",
+        "summary": "Marka rengi bir kez girilince 5.000+ isometrik çizim otomatik uyumlu hale gelir; tasarımcı/ajans/kurumsal iletişim ekiplerine aylık abonelik veya paket lisans.",
+        "customer": "Türkiye'de marka kimliği yenileyen KOBİler, dijital ajanslar, içeriğe renk tutarlılığı arayan sosyal medya yöneticileri ve sunum hazırlayan kurumsal ekipler.",
+        "problem": "Hazır stok illüstrasyonlar marka rengine uymaz; her proje için özel çizim pahalı ve yavaştır; mevcut kütüphaneler tek renk şablonlu ya da renk değiştirme çok manuel.",
+        "turkishAngle": "Türkçe sektör terminolojisi (ör. \"kurumsal kimlik rehberi\", \"marka rengi\") ile filtreleme; yerel ödeme (BKM Express, sanal POS) ve KDV dahili fiyatlandırma; Türkiye saat diliminde canlı destek; resmi kurum/üniversite onaylı lisans metni.",
+        "features": [
+          "Marka rengi girince tüm SVG'ler anında yeniden boyansın",
+          "Sektör/oluşum etiketli (fintech, e-ticaret, lojistik) arama ve paket indirme",
+          "Figma/Canva/PowerPoint eklentisi ile sürükle-bırak kullanım"
+        ],
+        "firstCustomers": [
+          "İstanbul'daki 3-5 büyüklüğü dijital ajans (marka yenileme projeleri)",
+          "Kurumsal iletişim müdürü olan 2 KOBİ (yıllık rapor/sunum ihtiyacı)",
+          "Üniversite tanıtım ofisi / TÜBİTAK proje ekipleri"
+        ],
+        "validation": [
+          "Figma Community'da \"marka rengi değiştirilebilir isometrik set\" ücretsiz 50 paket paylaş, 100+ indirme/hafta hedefle",
+          "Ajanslara demo gönder, 2 haftada 3 ödenmiş pilot (₺2.000-3.000/proje) al",
+          "Google Ads \"kurumsal illüstrasyon paketi\" TR anahtar kelimesi ile ₺500/gün bütçe, CAC < ₺150 test et"
+        ],
+        "stopCondition": "48 saatte: ücretsiz paket indirme < 20 VE pilot teklif kabul < 1 VE reklam CTR < 0.5% ise dur.",
+        "unknowns": [
+          "SVG renk motoru performansı (tarayıcıda 5.000+ dosya önizleme)",
+          "Türk müşterilerde abonelik vs tek seferlik lisans tercihi",
+          "Rekabet: Canva/Figma ücretsiz kütüphanelerinin renk esnekliği",
+          "Lisans hukuki metni (ticari kullanım, yeniden dağıtım yasak) kabul oranı",
+          "CDN bant genişliği maliyeti aylık 10.000+ indirmede"
+        ],
+        "mvpDays": 30,
+        "difficulty": "medium",
+        "builder": {
+          "buyer": "creator",
+          "format": "web",
+          "upfrontUsd": 500,
+          "monthlyUsd": 30,
+          "needsApi": false,
+          "needsPrivateData": false,
+          "needsGpu": false,
+          "basis": "Statik varlık kütüphanesi; CDN ve lisans sayfası yeterli. İlk 5.000+ illüstrasyon üretimi (sanatçı/araç maliyeti) ve basit bir web vitrini. Ölçek: indirme/bant genişliği lineer artar. Belirsizlik: marka rengi dinamik yeniden boyama motoru (SVG filtre/JS) varsa hafif client-side işlem gerekebilir; özel veri/API/GPU yok."
+        }
+      },
+      "analyzedAt": "2026-12-31T19:59:53.113Z",
+      "analyzedFingerprint": "8aa47ea602be9af94c7c3b95",
       "signals": [
         {
           "id": "s_fcff8abfdf6339a9816576c0",
@@ -1931,9 +2064,9 @@
           "title": "Liniqo",
           "description": "Liniqo is a library of 5,074 hairline isometric illustrations and 600+ interactive and scroll-driven figures in one consistent style. Set your brand colour once and every illustration follows. Export",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-17T06:01:03.394Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 429.95,
@@ -1942,7 +2075,7 @@
             "growth30d": 25.92625135459682,
             "profitMarginReported": 90,
             "foundedAt": "2026-03-28T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "polar",
             "sourceUrl": "https://trustmrr.com/startup/liniqo"
@@ -2143,7 +2276,7 @@
         "s_a853360bbd6765a8f313e09d"
       ],
       "firstSeen": "2026-12-28T22:37:02.880Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "f95f1e5c238b34ed537ecd24",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-28T22:38:57.821Z",
@@ -2196,18 +2329,18 @@
           "title": "LooksIQ",
           "description": "AI face rating app on Google Play. Take a photo, get a face score and a plan to improve. It got 612 installs in September 2026 and 37,812 in November, and the total is now over 100,000. Users come fro",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-28T22:37:02.880Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 1121.73,
+            "last30DaysUsd": 1148.08,
             "mrrUsd": 1136.1841666666667,
-            "totalUsd": 2830.76,
-            "growth30d": 1.2081130339065307,
+            "totalUsd": 2857.11,
+            "growth30d": 3.5855423426024093,
             "profitMarginReported": 75,
             "foundedAt": "2026-01-23T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "superwall",
             "sourceUrl": "https://trustmrr.com/startup/looksiq"
@@ -2229,7 +2362,7 @@
         "s_20cb6c3111369d5ae5b2e27d"
       ],
       "firstSeen": "2026-11-27T01:47:23.699Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "44f003c98fcef2af76e44b58",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-26T22:01:19.325Z",
@@ -2283,18 +2416,18 @@
           "title": "ScaleMock",
           "description": "ScaleMock is the first platform to offer 150+ HLD and LLD system design problems with interactive workspaces and real-time AI feedback, alongside Frontend Machine Coding and DSA practice. It is an all",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-11-27T01:47:23.699Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 339.38573145335823,
+            "last30DaysUsd": 375.674024811021,
             "mrrUsd": 0,
-            "totalUsd": 1141.159394524701,
-            "growth30d": 1469.6397755867893,
+            "totalUsd": 1177.4476878823637,
+            "growth30d": 1637.4710759730206,
             "profitMarginReported": 90,
             "foundedAt": "2026-01-07T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "razorpay",
             "sourceUrl": "https://trustmrr.com/startup/scalemock"
@@ -2387,7 +2520,7 @@
         "s_87b466d49a8ed2c8540f7e8a"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "3e20f340e53bc6746b3d5e60",
       "analysisStatus": "pending",
       "signals": [
@@ -2399,9 +2532,9 @@
           "title": "IndieTools",
           "description": "IndieTools is a platform for discovering and showcasing products built by indie makers, helping creators gain visibility and users discover useful independent tools.\n- Value proposition: A discovery and growth platform where people can explore independent products, connect with founders, compare products, and track public updates and performance.\n- Problem solved: Independent products and their founders need ongoing visibility and a lasting place to be discovered, compared, and followed beyond launch day.\n- Pricing model: Free: $0 forever with unlimited product listings; Standard: $20 one-time per product; Authority: $39 one-time per product.\n- Target persona: Independent product founders and people exploring indie SaaS products, apps, and developer tools.\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Both)\n- Team size: 1 person\n- Fu",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 127.19,
@@ -2410,8 +2543,8 @@
             "growth30d": 217.975,
             "profitMarginReported": 94,
             "foundedAt": "2026-01-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-31T04:51:38.355Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T10:58:14.387Z",
             "paymentProvider": "dodopayment",
             "sourceUrl": "https://trustmrr.com/startup/indietools"
           }
@@ -2425,40 +2558,40 @@
       "confidence": "low"
     },
     {
-      "id": "p_393b6a2fdee4a2715b04187e",
-      "title": "Dom Spirit - Numerology & Wellness App",
+      "id": "p_3f06b8b0ffce9bef3b5d29d0",
+      "title": "so-me.studio",
       "category": "AI",
       "signalIds": [
-        "s_e9d34d46120fc51e501420a7"
+        "s_98c2273552c6d1b73d091b9b"
       ],
-      "firstSeen": "2026-12-24T14:08:25.353Z",
-      "lastSeen": "2026-12-24T14:08:25.353Z",
-      "fingerprint": "78632f52865234478da6431d",
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "2ae2ac90cc8f2814cc6334a3",
       "analysisStatus": "pending",
       "signals": [
         {
-          "id": "s_e9d34d46120fc51e501420a7",
+          "id": "s_98c2273552c6d1b73d091b9b",
           "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/domspirit",
-          "productUrl": "https://apps.apple.com/us/app/dom-numerology-wellness/id6758561239?uo=4",
-          "title": "Dom Spirit - Numerology & Wellness App",
-          "description": "Personalized numerology readings and daily wellness guidance to help people understand themselves, relationships, and life patterns.\n- Value proposition: Personalized numerology readings and daily wellness guidance to help people understand themselves, relationships, and life patterns.\n- Problem solved: People seeking self-understanding and direction lack personalized, everyday tools for reflecting on their strengths, purpose, relationships, and well-being.\n- Pricing model: Free to start with a 3-day Premium trial; Premium costs $14.99 or $129.99 annually.\n- Target persona: People interested in numerology, self-discovery, relationship compatibility, and wellness practices.\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Team size: 1 person\n- Funding: Bootstrapped\n- Estimated user count: 0\n- Additi",
+          "url": "https://trustmrr.com/startup/so-me-studio",
+          "productUrl": "https://so-me.studio/",
+          "title": "so-me.studio",
+          "description": "so-me.studio is a social media management platform built for AI agents. Connect Claude, ChatGPT or any MCP agent to post, reply and report across 18 platforms, including Instagram, Facebook, X, LinkedIn, TikTok and YouTube. You set the rules and approve what goes live. It also includes a content calendar, social inbox, analytics, comment automation, approval workflows, link-in-bio pages, a REST API and a CLI.\n- Value proposition: Lets AI agents run your social media on 18 platforms while you approve what goes live\n- Problem solved: Cuts the manual work of posting, replying and reporting across separate social media apps\n- Pricing model: $10/month (Lite), $25/month (Creator), $50/month (Standard), $99/month (Advanced), per workspace\n- Target persona: Creators, agencies, startups and ecommerce brands\n- Audience type: [B2B](https://trustmrr.com/search?targetAudience=B2B)\n- Team size: 2–5 people\n- Funding: Bootstrapped\n- Estimated user count: 0\n- Additional info: Claude and ChatGPT plugins, MCP server with 200+ tools, n8n, Zapier and Make integrations, 7-day free trial, 30-day money-back guarantee\n- ",
           "category": "AI",
-          "publishedAt": "2026-12-24T14:08:25.752Z",
-          "firstSeen": "2026-12-24T14:08:25.353Z",
-          "lastSeen": "2026-12-24T14:08:25.353Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 109.13,
-            "mrrUsd": 132.65,
-            "totalUsd": 1738.44,
-            "growth30d": 2.6815957847196032,
-            "profitMarginReported": null,
-            "foundedAt": "2025-12-19T00:00:00.000Z",
-            "observedAt": "2026-12-24T14:08:25.752Z",
-            "syncedAt": "2026-12-24T13:01:00.607Z",
-            "paymentProvider": "revenuecat",
-            "sourceUrl": "https://trustmrr.com/startup/domspirit"
+            "last30DaysUsd": 1722.29,
+            "mrrUsd": 1945.93,
+            "totalUsd": 2707.47,
+            "growth30d": 99.03963943141103,
+            "profitMarginReported": 71,
+            "foundedAt": "2025-12-21T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T16:21:12.142Z",
+            "paymentProvider": "lemonsqueezy",
+            "sourceUrl": "https://trustmrr.com/startup/so-me-studio"
           }
         }
       ],
@@ -2477,7 +2610,7 @@
         "s_de1ba73a7361d5ce990b252c"
       ],
       "firstSeen": "2026-12-30T06:43:12.906Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "9f9422024ee7d8875b937e32",
       "analysisStatus": "pending",
       "signals": [
@@ -2489,19 +2622,19 @@
           "title": "Toybox AI",
           "description": "Growing startup with incredible SEO: about 10,000 Google clicks a month, double the month before. It gets 1 million Google impressions a month. It averages about 1st place for \"how many images can i generate with chatgpt free\" and \"roast me prompt\", and top 3 for \"chatgpt image limit\". Toybox AI puts all your AI tools in one place. Edit photos, make flyers and logos, create images, videos and music, and build landing pages.\n- Value proposition: All your AI tools in one place, with one account and one credit balance. No juggling separate subscriptions for photo editing, flyers, logos, images, video, music and landing pages. Check out the SEO, its doing amazing and growing.\n- Problem solved: People pay for several AI apps to do small jobs, like removing someone from a photo, making a flyer or fixing a blurry picture. Toybox AI does them all in the browser, on a computer or phone.\n- Pricing model: Free to start. Pro is $9.99/month and Max is $29.99/month. Yearly plans are available, and credit packs start at $4.99.\n- Target persona: Small businesses, creators and people who need a photo or flyer done\n- Audience ty",
           "category": "Developer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T06:43:12.906Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 586.45,
+            "last30DaysUsd": 658.4,
             "mrrUsd": 487.81,
-            "totalUsd": 5791.56,
-            "growth30d": 92.45536886321874,
+            "totalUsd": 5863.51,
+            "growth30d": 116.06720924127072,
             "profitMarginReported": 95,
             "foundedAt": "2025-12-02T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-30T13:02:22.052Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T06:54:37.047Z",
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/toybox-ai"
           }
@@ -2522,7 +2655,7 @@
         "s_ca187c9500e2d30830bed189"
       ],
       "firstSeen": "2026-12-16T08:41:11.205Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "4ea13deb5377c06687e67af2",
       "analysisStatus": "failed",
       "lastAttemptAt": "2026-12-29T07:19:59.977Z",
@@ -2535,9 +2668,9 @@
           "title": "HolyShot.ai",
           "description": "HolyShot.ai transforms your photos into stunning AI portraits across 60+ artistic styles. Upload once and get professional-quality variations - from Cyberpunk and Dragon Ball to romantic Valentine's Day themes. Powered by the best AI models for exceptional results, with real-time tracking and a smart credit system. Start with free credits and turn your moments into art.\n- Value proposition: Create stunning portraits and photo transformations using AI with 75+ styles, starting with 10 free credits.\n- Problem solved: Transforms a single selfie into a variety of professionally styled portraits without the need for a professional photoshoot.\n- Pricing model: Small: $6 for 20 credits, Medium: $12 for 50 credits, Large: $20 for 100 credits, XL: $50 for 300 credits\n- Target persona: Individuals looking for professional and creative portraits\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Funding: Bootstrapped\n- Estimated user count: 0\n- Markets: [AI](https://trustmrr.com/category/ai), [Content Creation](https://trustmrr.com/category/conte",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-16T08:41:11.205Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 329,
@@ -2546,8 +2679,8 @@
             "growth30d": 54733.333333333336,
             "profitMarginReported": null,
             "foundedAt": "2025-11-28T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": "2026-12-31T02:58:17.638Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T09:01:18.242Z",
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/holyshot-ai"
           }
@@ -2646,51 +2779,6 @@
       "confidence": "low"
     },
     {
-      "id": "p_d6b32d83c1466d8585191a32",
-      "title": "Fadi IT Solutions LLC",
-      "category": "AI",
-      "signalIds": [
-        "s_8c4129647b755b2888196dac"
-      ],
-      "firstSeen": "2026-12-24T14:08:25.353Z",
-      "lastSeen": "2026-12-24T23:02:52.857Z",
-      "fingerprint": "71a44035ae9be76debd9742b",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_8c4129647b755b2888196dac",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/fadi-it-solutions-llc",
-          "productUrl": "https://casetracker.io/",
-          "title": "Fadi IT Solutions LLC",
-          "description": "Provides free USCIS case status checks with plain-English explanations, plus automatic WhatsApp and email alerts and case-tracking tools.\n- Value proposition: Provides free USCIS case status checks with plain-English explanations, plus automatic WhatsApp and email alerts and case-tracking tools.\n- Problem solved: Helps immigrants and legal professionals avoid repeatedly checking USCIS for case updates and understand what each status means and what may happen next.\n- Pricing model: Free case status checks; free email alerts for one case; Personal plan $4.99/month or $19/year; firm plans available with a 14-day free trial.\n- Target persona: Immigrants tracking USCIS applications and petitions, and immigration law firms and consultants monitoring client cases.\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Bot",
-          "category": "AI",
-          "publishedAt": "2026-12-24T23:02:53.073Z",
-          "firstSeen": "2026-12-24T14:08:25.353Z",
-          "lastSeen": "2026-12-24T23:02:52.857Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 691.63,
-            "mrrUsd": 319.66,
-            "totalUsd": 952.86,
-            "growth30d": 186.66224561694366,
-            "profitMarginReported": null,
-            "foundedAt": "2025-08-02T00:00:00.000Z",
-            "observedAt": "2026-12-24T23:02:53.073Z",
-            "syncedAt": "2026-12-24T18:53:41.434Z",
-            "paymentProvider": "stripe",
-            "sourceUrl": "https://trustmrr.com/startup/fadi-it-solutions-llc"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
       "id": "p_2c7274b3744dc43ca6d140ba",
       "title": "DualBook",
       "category": "AI",
@@ -2743,7 +2831,7 @@
         "s_574f28af8f382751261999ef"
       ],
       "firstSeen": "2026-12-22T23:15:10.154Z",
-      "lastSeen": "2026-12-27T05:56:01.098Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "f2b1937da04cca264d3faf23",
       "analysisStatus": "pending",
       "signals": [
@@ -2755,18 +2843,18 @@
           "title": "AskStanley AI",
           "description": "[Combined Stripe accounts: $8.1K MRR and $150K+ all-time. The verified figures below are from our main account only]. AI-powered finance recruiting prep used by thousands of students across 250+ schoo",
           "category": "AI",
-          "publishedAt": "2026-12-27T05:56:01.371Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-22T23:15:10.154Z",
-          "lastSeen": "2026-12-27T05:56:01.098Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 7017.42,
-            "mrrUsd": 7065.42,
-            "totalUsd": 86418.01,
-            "growth30d": 5.212323663334712,
+            "last30DaysUsd": 6853.42,
+            "mrrUsd": 6918.08,
+            "totalUsd": 87365.01,
+            "growth30d": 5.926687116564419,
             "profitMarginReported": 90,
             "foundedAt": "2025-04-30T00:00:00.000Z",
-            "observedAt": "2026-12-27T05:56:01.371Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/askstanley-llc"
@@ -2788,7 +2876,7 @@
         "s_40f6b7794d1a0f2cfe99ebcb"
       ],
       "firstSeen": "2026-12-05T20:38:41.475Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "d8320b6a20a9b186cb59be28",
       "analysisStatus": "pending",
       "signals": [
@@ -2800,9 +2888,9 @@
           "title": "Screen Charm",
           "description": "A macOS screen-recording app for creating smooth, professional recordings with built-in zoom effects.",
           "category": "Consumer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-05T20:38:41.475Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 1080.5,
@@ -2811,56 +2899,10 @@
             "growth30d": 13.281331907487766,
             "profitMarginReported": 100,
             "foundedAt": "2025-04-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/screen-charm"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_882c84b18e11481d3977aee1",
-      "title": "Hooked",
-      "category": "AI",
-      "signalIds": [
-        "s_b48c1401e019cd160c902374"
-      ],
-      "firstSeen": "2026-12-10T03:16:04.929Z",
-      "lastSeen": "2026-12-24T14:08:25.353Z",
-      "fingerprint": "bef469f4c967195f54735b2b",
-      "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-19T12:25:58.656Z",
-      "signals": [
-        {
-          "id": "s_b48c1401e019cd160c902374",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/hooked",
-          "productUrl": "https://hooked.so/",
-          "title": "Hooked",
-          "description": "Hooked is an AI video studio for ads and short-form content. Users turn a prompt, script, article, PDF or product link into ready-to-post videos: UGC ads with AI avatars, talking avatars, faceless and",
-          "category": "AI",
-          "publishedAt": "2026-12-24T14:08:25.766Z",
-          "firstSeen": "2026-12-10T03:16:04.929Z",
-          "lastSeen": "2026-12-24T14:08:25.353Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 10634.835416092421,
-            "mrrUsd": 1473,
-            "totalUsd": 37118.38260979066,
-            "growth30d": 48.18812825466276,
-            "profitMarginReported": 50,
-            "foundedAt": "2025-01-17T00:00:00.000Z",
-            "observedAt": "2026-12-24T14:08:25.766Z",
-            "syncedAt": null,
-            "paymentProvider": "stripe",
-            "sourceUrl": "https://trustmrr.com/startup/hooked"
           }
         }
       ],
@@ -2879,7 +2921,7 @@
         "s_3c26a6eeb467b530175260d7"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "7d954df474547072cfbb7173",
       "analysisStatus": "pending",
       "signals": [
@@ -2891,19 +2933,19 @@
           "title": "Reimagine",
           "description": "Reimagine is an AI photo editor and visual redesign app for room, exterior and garden makeovers. It also supports image generation, object replacement, background editing and photo enhancement and restoration.\n- Value proposition: AI-powered photo editing and visual redesign for interiors, exteriors, gardens and more.\n- Problem solved: Helps users visualize redesign ideas from photos and enhance or restore images.\n- Pricing model: Free to download with in-app purchases.\n- Target persona: People exploring home design and photo editing\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Both)\n- Funding: Bootstrapped\n- Estimated user count: 0\n- Additional info: Available on web, the App Store, and Google Play; offers 10 AI tools and HD exports.\n- Markets: [Mobile Apps](https://trustmrr.com/category/mobile-apps), [AI](https://trustmrr.com/category/ai), [Design Tools](https://trustmrr.co",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 1280.61,
-            "mrrUsd": 1237.8,
-            "totalUsd": 11039.03,
-            "growth30d": 1.7293698960948523,
+            "last30DaysUsd": 1295.95,
+            "mrrUsd": 1253.14,
+            "totalUsd": 11054.37,
+            "growth30d": 2.947952082869972,
             "profitMarginReported": 70,
             "foundedAt": "2025-01-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-30T10:16:05.971Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T06:54:59.665Z",
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/reimagine"
           }
@@ -2917,46 +2959,45 @@
       "confidence": "low"
     },
     {
-      "id": "p_a62b9c94e779c8776fc4e6fe",
-      "title": "Premierdelaclasse.lol",
-      "category": "E-commerce",
+      "id": "p_69a05dd87237bd7504f18f58",
+      "title": "SlotMaps",
+      "category": "Other",
       "signalIds": [
-        "s_b8b6e0412058eaeb996ad15d"
+        "s_d98a3ecc8df3d6b047ec72fb"
       ],
-      "firstSeen": "2026-12-15T14:03:45.425Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
-      "fingerprint": "ade19760088151ce2cd65e0b",
-      "analysisStatus": "failed",
-      "lastAttemptAt": "2026-12-19T12:26:40.129Z",
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "65f01470b6fb9d36aeb2f20a",
+      "analysisStatus": "pending",
       "signals": [
         {
-          "id": "s_b8b6e0412058eaeb996ad15d",
+          "id": "s_d98a3ecc8df3d6b047ec72fb",
           "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/premierdelaclasse",
-          "productUrl": "https://premierdelaclasse.lol/",
-          "title": "Premierdelaclasse.lol",
-          "description": "La 1re place est à 499,50 € Pas de jury, pas d'algorithme. Votre rang, c'est ce que vous versez. Dès 0,30 €.\n- Value proposition: A pay-to-rank directory where startups and websites buy a position by contributing money, with their name, tagline, logo, and clickable link displayed.\n- Problem solved: Provides a simple way for startups and websites to gain visibility and a listing in a public ranking without relying on a jury or algorithm.\n- Pricing model: One-time contribution starting at €1; ranking position is determined by the amount contributed. Current suggested entry is €3.\n- Target persona: Startups, website owners, and entrepreneurs seeking visibility and promotion.\n- Audience type: [Both](https://trustmrr.com/search?targetAudience=Both)\n- Estimated user count: 500\n- Additional info: The site",
-          "category": "E-commerce",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
-          "firstSeen": "2026-12-15T14:03:45.425Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "url": "https://trustmrr.com/startup/slotmaps",
+          "productUrl": "https://slotmaps.com/",
+          "title": "SlotMaps",
+          "description": "SlotMaps tells slot players which machines are worth sitting down at, and when to walk away. 360+ guides say what to look for on the screen and the number where a game becomes worth playing. Ask the chat about any machine, or send a photo of one you don't recognize and it tells you what it is and what to check. There's a map of where players have seen each game, and a section for cruise ship casinos. On the web and iPhone.\n- Value proposition: Tells slot players which machines are worth playing right now, what to look for on the screen, and when to walk away.\n- Problem solved: Most slot players sit down and hope. Some machines save progress toward a bonus when a player leaves, and the next person gets it. Finding out which games do that, and at what number they're worth playing, used to mean digging through forums and videos one game at a time.\n- Pricing model: $29.99/month (first month $5.99), $299.99/year, $4.99 day pass, $14.99 cruise pass for 10 days. Free account with a few chat questions a day.\n- Target persona: Casino slot players in the US: regulars who want to stop guessing, advantage pla\n- Audience t",
+          "category": "Other",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 7817.9935413044495,
-            "mrrUsd": 30.72,
-            "totalUsd": 15537.834512478461,
-            "growth30d": 355655.46676433063,
+            "last30DaysUsd": 467.87,
+            "mrrUsd": 529.88,
+            "totalUsd": 5074.73,
+            "growth30d": 26.47869809688582,
             "profitMarginReported": null,
-            "foundedAt": "2024-11-15T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": "2026-12-30T22:59:21.941Z",
+            "foundedAt": "2024-10-16T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T15:00:02.191Z",
             "paymentProvider": "stripe",
-            "sourceUrl": "https://trustmrr.com/startup/premierdelaclasse"
+            "sourceUrl": "https://trustmrr.com/startup/slotmaps"
           }
         }
       ],
       "momentum": 0,
-      "velocity": 0,
+      "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -2970,7 +3011,7 @@
         "s_5a9bc4eb5506bb8209f126ee"
       ],
       "firstSeen": "2026-12-04T08:00:46.668Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "eaa3033ba6b5d1eb0a9d28fc",
       "analysisStatus": "pending",
       "signals": [
@@ -2982,9 +3023,9 @@
           "title": "Mediaboost",
           "description": "Guaranteed PR packages and backlinks to boost SEO, AIO and social trust",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-04T08:00:46.668Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 7389,
@@ -2993,7 +3034,7 @@
             "growth30d": 162.30031948881788,
             "profitMarginReported": 70,
             "foundedAt": "2024-08-25T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/mediaboost"
@@ -3060,7 +3101,7 @@
         "s_322adf9fd504a571c31e82fd"
       ],
       "firstSeen": "2026-12-12T09:43:40.074Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "9c8a3efa402880ca69414c48",
       "analysisStatus": "pending",
       "signals": [
@@ -3072,9 +3113,9 @@
           "title": "InstaDM",
           "description": "InstaDM is the Instagram outreach platform I built to replace the manual DM grind that agencies, founders, and sales teams were paying VAs to do. It handles the full outbound funnel in one product. My",
           "category": "Other",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-12T09:43:40.074Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 2550,
@@ -3083,7 +3124,7 @@
             "growth30d": 399.02152641878666,
             "profitMarginReported": 88,
             "foundedAt": "2024-01-09T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/instadm"
@@ -3286,7 +3327,7 @@
         "s_7badd4919099acb5734ff57c"
       ],
       "firstSeen": "2026-12-23T06:11:12.937Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "e5f2893da381be789b56be31",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-29T20:05:57.230Z",
@@ -3342,21 +3383,67 @@
           "title": "Memory Film",
           "description": "A film made from your photographs for the people and moments that matter",
           "category": "E-commerce",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-23T06:11:12.937Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 12108.08,
+            "last30DaysUsd": 12974.62,
             "mrrUsd": 0,
-            "totalUsd": 12172.75,
-            "growth30d": 18622.869955156948,
+            "totalUsd": 13039.29,
+            "growth30d": 19962.81119529921,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/memory-film"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": 0,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
+      "id": "p_a62b9c94e779c8776fc4e6fe",
+      "title": "Premierdelaclasse.lol",
+      "category": "E-commerce",
+      "signalIds": [
+        "s_b8b6e0412058eaeb996ad15d"
+      ],
+      "firstSeen": "2026-12-15T14:03:45.425Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "b39d8fd8a28221b95b2d90ca",
+      "analysisStatus": "failed",
+      "lastAttemptAt": "2026-12-19T12:26:40.129Z",
+      "signals": [
+        {
+          "id": "s_b8b6e0412058eaeb996ad15d",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/premierdelaclasse",
+          "productUrl": "https://premierdelaclasse.lol/",
+          "title": "Premierdelaclasse.lol",
+          "description": "La 1re place est à 499,50 € Pas de jury, pas d'algorithme. Votre rang, c'est ce que vous versez. Dès 0,30 €.",
+          "category": "E-commerce",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-12-15T14:03:45.425Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 7786.332221324556,
+            "mrrUsd": 30.65,
+            "totalUsd": 15537.834512478461,
+            "growth30d": 22896.415576482566,
+            "profitMarginReported": null,
+            "foundedAt": null,
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": null,
+            "paymentProvider": "stripe",
+            "sourceUrl": "https://trustmrr.com/startup/premierdelaclasse"
           }
         }
       ],
@@ -3420,7 +3507,7 @@
         "s_8d0e9192b9563e2ce9605d7f"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "ba87ee8e8da8b3eaa032f849",
       "analysisStatus": "pending",
       "signals": [
@@ -3432,19 +3519,19 @@
           "title": "Bible Saga",
           "description": "Bible Saga turns Bible stories into short, vertical, cinematic series, with a daily verse, reflection and prayer. Like short-drama apps, made for a Christian audience. On iOS and Android since October 2026. 13 series, 82 episodes, app in 6 languages. Rated 4.8 on the US App Store (76 ratings).\n- Value proposition: Watch the Bible like a series: short cinematic episodes, each linked to the Scripture passage behind it.\n- Problem solved: Helps people who struggle to keep up with long Bible reading build a daily habit in a few minutes a day.\n- Pricing model: US prices: $5.99/week or $49.99/year, with lower-priced yearly offers\n- Target persona: Christian adults, mainly in the US, who want short daily Bible content\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Funding: Bootstrapped\n- Estimated user count: 0\n- Additional info: Most subscribers are on the annual plan. English audio with subtitles in 6 languages. Episode visuals, voices and animation are AI-gene",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 4520.41,
-            "mrrUsd": 1166.52,
-            "totalUsd": 7496.74,
-            "growth30d": 61.809018244817736,
+            "last30DaysUsd": 4606.38,
+            "mrrUsd": 1173.18,
+            "totalUsd": 7582.71,
+            "growth30d": 64.88633231555625,
             "profitMarginReported": 0,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-30T09:45:39.037Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": "2026-12-31T06:54:59.580Z",
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/bible-saga"
           }
@@ -3465,7 +3552,7 @@
         "s_3f3242b7527d38923b7e45ff"
       ],
       "firstSeen": "2026-12-10T22:58:53.066Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "8dce3674408499dec7e22939",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-30T06:44:37.377Z",
@@ -3522,66 +3609,21 @@
           "title": "Slane",
           "description": "Slane is one calm Mac app for storage, apps, speed, security and privacy. Every change is explained first and can be undone after.",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-10T22:58:53.066Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 1803,
+            "last30DaysUsd": 1818,
             "mrrUsd": 0,
-            "totalUsd": 1813,
+            "totalUsd": 1828,
             "growth30d": 17930,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/slane"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_bb6755ea9e1d87a6830e6915",
-      "title": "bulktranscripts",
-      "category": "AI",
-      "signalIds": [
-        "s_003b8e3edaac93c669ecaede"
-      ],
-      "firstSeen": "2026-11-24T03:35:07.160Z",
-      "lastSeen": "2026-12-24T14:08:25.353Z",
-      "fingerprint": "e04157a638368672f9da6646",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_003b8e3edaac93c669ecaede",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/bulktranscripts",
-          "productUrl": "https://bulktranscripts.co/",
-          "title": "bulktranscripts",
-          "description": "Download transcripts from YouTube videos, playlists, or channels in bulk and export them in multiple formats, including AI-ready documents.\n- Value proposition: Download transcripts from YouTube videos, playlists, or channels in bulk and export them in multiple formats, including AI-ready documents.\n- Problem solved: Manually opening videos and downloading, combining, and organizing transcripts one at a time is slow and can lose titles, links, and timestamps.\n- Pricing model: Free for 30 transcripts; one-time credit packs: Starter $9.99 for 200, Pro $14.99 for 1,200, Business $29 for 5,000, Scale $99 for 25,000, and Agency $499 for 200,000. Credits never expire; no subscription.\n- Target persona: Researchers, students, creators, and AI-tool users who need transcripts from YouTube channels, playlists, or videos in bulk.\n- Audienc",
-          "category": "AI",
-          "publishedAt": "2026-12-24T14:08:25.766Z",
-          "firstSeen": "2026-11-24T03:35:07.160Z",
-          "lastSeen": "2026-12-24T14:08:25.353Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 1516.89,
-            "mrrUsd": 0,
-            "totalUsd": 3782.193417054328,
-            "growth30d": 103.07513119845775,
-            "profitMarginReported": 72,
-            "foundedAt": null,
-            "observedAt": "2026-12-24T14:08:25.766Z",
-            "syncedAt": "2026-12-24T12:30:00.827Z",
-            "paymentProvider": "dodopayment",
-            "sourceUrl": "https://trustmrr.com/startup/bulktranscripts"
           }
         }
       ],
@@ -3632,51 +3674,6 @@
       ],
       "momentum": 0,
       "velocity": null,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_94557bb4f77cf63572d8d99c",
-      "title": "vidgenn",
-      "category": "AI",
-      "signalIds": [
-        "s_50a70086795d02ab6b392446"
-      ],
-      "firstSeen": "2026-12-22T00:45:11.147Z",
-      "lastSeen": "2026-12-24T14:08:25.353Z",
-      "fingerprint": "dd4aa88a08ea71c312ca0366",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_50a70086795d02ab6b392446",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/vidgenn",
-          "productUrl": "https://vidgenn.com/",
-          "title": "vidgenn",
-          "description": "VidGenn makes faceless documentary videos for YouTube with AI. Type a topic, pick a voice, and get a finished video with script, narration, real footage, captions and music in minutes\n- Value proposition: Automatically create faceless YouTube documentaries from a topic or script, including AI-written scripts, narration, licensed footage, motion graphics, and an editable MP4.\n- Problem solved: Reduces the time and effort required to research, script, narrate, source footage for, and edit faceless YouTube documentaries.\n- Pricing model: Subscription plans: Mini $9/month (10 minutes), Starter $19/month (30 minutes), Creator $38/month (60 minutes), and Pro $99/month (180 minutes).\n- Target persona: Creators and operators of faceless YouTube channels making documentary videos.\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Estimated user count: 0\n- Ad",
-          "category": "AI",
-          "publishedAt": "2026-12-24T14:08:25.766Z",
-          "firstSeen": "2026-12-22T00:45:11.147Z",
-          "lastSeen": "2026-12-24T14:08:25.353Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 1174.5583725583876,
-            "mrrUsd": 1041.12,
-            "totalUsd": 1568.4811488242067,
-            "growth30d": 230.00371172683128,
-            "profitMarginReported": 90,
-            "foundedAt": null,
-            "observedAt": "2026-12-24T14:08:25.766Z",
-            "syncedAt": "2026-12-24T12:58:59.818Z",
-            "paymentProvider": "dodopayment",
-            "sourceUrl": "https://trustmrr.com/startup/vidgenn"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -3735,7 +3732,7 @@
         "s_7e3b31bcd175bff4ed2c5727"
       ],
       "firstSeen": "2026-11-01T21:28:49.275Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "5488453f4a13ff5477d53796",
       "analysisStatus": "pending",
       "signals": [
@@ -3747,19 +3744,19 @@
           "title": "fluxx.work",
           "description": "Studio.Fluxx is an AI-powered product photography and creative content generation platform that helps e-commerce brands, online sellers, and businesses create professional-quality product images, fashion photoshoots, lifestyle visuals, and marketing creatives without expensive photography studios or professional shoots. Users can upload a regular product image and transform it into studio-quality visuals using AI, including lifestyle photography, model photoshoots, apparel try-ons, product cata\n- Value proposition: Transform ordinary product photos into professional, studio-quality e-commerce visuals in minutes using AI. Studio.Fluxx helps brands eliminate expensive photoshoots, reduce content production costs, and generate unlimited creative variations while preserving the original product's identity, colours\n- Problem solved: Eliminates the need for expensive photography studios, professional models, and time-consuming product shoots.\n- Pricing model: Credit-based pricing, starting with a free tier and paid image-generation packages.\n- Target persona: Shopify sellers, D2C brands, fashion and jewellery brands, e-commerce businesses\n- Audience type: [B2B](https://trustmrr.com/searc",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-11-01T21:28:49.275Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 424.448521895159,
+            "last30DaysUsd": 436.9303559799449,
             "mrrUsd": 0,
-            "totalUsd": 456.3189517429527,
-            "growth30d": 791041.5097860206,
+            "totalUsd": 468.80078582773865,
+            "growth30d": 814306.7505710392,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": "2026-12-31T05:52:54.898Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T17:52:27.797Z",
             "paymentProvider": "razorpay",
             "sourceUrl": "https://trustmrr.com/startup/fluxxwork"
           }
@@ -3780,7 +3777,7 @@
         "s_93cc70843081b1cea243683c"
       ],
       "firstSeen": "2026-12-27T05:56:01.098Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "4153bc5ddf58669eab8c1c8c",
       "analysisStatus": "pending",
       "signals": [
@@ -3792,18 +3789,18 @@
           "title": "JOVITA AI",
           "description": "An alternative to every creator app.",
           "category": "Consumer",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-27T05:56:01.098Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 351.25,
+            "last30DaysUsd": 357.04,
             "mrrUsd": 0,
-            "totalUsd": 444.1,
-            "growth30d": 18583.510638297877,
+            "totalUsd": 449.89,
+            "growth30d": 18891.489361702133,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/jovita"
@@ -3908,6 +3905,51 @@
       "confidence": "low"
     },
     {
+      "id": "p_29f2e89b26f27b040576d88a",
+      "title": "ThatGirl75",
+      "category": "AI",
+      "signalIds": [
+        "s_71e0166084f33c3e08ba50ac"
+      ],
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "298b58c08b15c1b61e4ba984",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_71e0166084f33c3e08ba50ac",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/thatgirl75",
+          "productUrl": "https://apps.apple.com/us/app/thatgirl75/id6821369710?uo=4",
+          "title": "ThatGirl75",
+          "description": "A women-focused 75-day wellness challenge app with customizable programs, daily habit tracking, photo proof, community chats, and recipes.\n- Value proposition: A women-focused 75-day wellness challenge app with customizable programs, daily habit tracking, photo proof, community chats, and recipes.\n- Problem solved: Helps women stay consistent and accountable with wellness habits through structured challenges, evidence-based tracking, streaks, and social support.\n- Pricing model: Free to download; Plus subscription: $49.99/year or $6.99/week.\n- Target persona: Women seeking structured wellness challenges and habit-building support.\n- Audience type: [B2C](https://trustmrr.com/search?targetAudience=B2C)\n- Estimated user count: 0\n- Additional info: iPhone app with eight challenge programs, customizable task lists, friend tracking, ",
+          "category": "AI",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 243.35,
+            "mrrUsd": 80.83,
+            "totalUsd": 261.65,
+            "growth30d": 200,
+            "profitMarginReported": null,
+            "foundedAt": null,
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": "2026-12-31T13:09:34.400Z",
+            "paymentProvider": "revenuecat",
+            "sourceUrl": "https://trustmrr.com/startup/thatgirl75"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": null,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
       "id": "p_de2cca23d89fa7e8d0da1dea",
       "title": "Orbl.app",
       "category": "Other",
@@ -3915,8 +3957,8 @@
         "s_b44e582c79043178b5d8ea19"
       ],
       "firstSeen": "2026-12-29T20:05:05.546Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
-      "fingerprint": "5ddb379a455ea208ab137337",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "60829bf419ee450831a1df04",
       "analysisStatus": "pending",
       "signals": [
         {
@@ -3925,11 +3967,11 @@
           "url": "https://trustmrr.com/startup/orbl-app",
           "productUrl": "https://orbl.app/",
           "title": "Orbl.app",
-          "description": "Your Mac desktop, a live dashboard.\n- Value proposition: A free, private Mac desktop app that combines low-CPU live wallpapers, useful widgets, a Dynamic Island-style notch panel, wellbeing tools, and desktop pets in one native experience.\n- Problem solved: Makes a Mac desktop more useful and engaging while helping users stay organized and maintain healthy work habits, without adding noticeable system load or sending personal data to servers.\n- Pricing model: Free forever with core features; Premium is a one-time lifetime payment, currently $39 for the first 50 buyers and $49 afterward.\n- Target persona: Mac users, including students, creatives, developers, founders, and people seeking a calm, focused desktop.\n- Audience type:",
+          "description": "Your Mac desktop, a live dashboard.",
           "category": "Other",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-29T20:05:05.546Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 220.91474411205834,
@@ -3938,8 +3980,8 @@
             "growth30d": 466.44806182579066,
             "profitMarginReported": 100,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.261Z",
-            "syncedAt": "2026-12-30T17:12:28.901Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": null,
             "paymentProvider": "dodopayment",
             "sourceUrl": "https://trustmrr.com/startup/orbl-app"
           }
@@ -4051,7 +4093,7 @@
         "s_5e537c35f01589e95d9ac06a"
       ],
       "firstSeen": "2026-12-16T21:11:25.282Z",
-      "lastSeen": "2026-12-30T06:43:12.906Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "1a94b7919fb1f3d54c60c4d9",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-28T22:38:44.423Z",
@@ -4105,18 +4147,18 @@
           "title": "Superscribe.io",
           "description": "AI call notes app for iPhone and Android on the phone number you already have, with no meeting bot. Record phone calls and in-person meetings for instant call transcription, meeting minutes, summaries",
           "category": "AI",
-          "publishedAt": "2026-12-30T06:43:13.074Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-16T21:11:25.282Z",
-          "lastSeen": "2026-12-30T06:43:12.906Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 189.15262122179792,
-            "mrrUsd": 163.07,
+            "mrrUsd": 162.32,
             "totalUsd": 191.5580441644054,
             "growth30d": 7763.590966533169,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-30T06:43:13.074Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/superscribe-io"
@@ -4406,7 +4448,7 @@
         "s_fa162eadbbc6fb28a506b62f"
       ],
       "firstSeen": "2026-12-31T06:39:25.067Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "de71088ebe2af3a688af158a",
       "analysisStatus": "pending",
       "signals": [
@@ -4418,18 +4460,18 @@
           "title": "PolyPick",
           "description": "The #1 AI platform for beating prediction markets. Analyze Polymarket, Kalshi & more with AI, copy top traders, track whales, and make smarter bets in seconds.",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-31T06:39:25.067Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 7726.56,
-            "mrrUsd": 11214.43,
-            "totalUsd": 39135.9,
-            "growth30d": -46.46197211595693,
+            "last30DaysUsd": 2367.96,
+            "mrrUsd": 2641.38,
+            "totalUsd": 53942.38,
+            "growth30d": -25.834377349035336,
             "profitMarginReported": 98,
             "foundedAt": "2026-05-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "whop",
             "sourceUrl": "https://trustmrr.com/startup/polypick"
@@ -4437,7 +4479,7 @@
         }
       ],
       "momentum": 0,
-      "velocity": null,
+      "velocity": 0,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -4451,7 +4493,7 @@
         "s_fe35ddcbc03727ed93cf0b59"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "c8c1446ea8a340a49b723710",
       "analysisStatus": "pending",
       "signals": [
@@ -4463,18 +4505,18 @@
           "title": "BeatMotion",
           "description": "AI music and music video generator. Type a prompt, paste your lyrics or upload a photo, and get an original song with vocals plus a matching HD video, ready for TikTok, YouTube and Instagram. Built fo",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 397,
+            "last30DaysUsd": 368,
             "mrrUsd": 368,
             "totalUsd": 2705.68,
-            "growth30d": -40.119760479041915,
+            "growth30d": -25.6540384651398,
             "profitMarginReported": 50,
             "foundedAt": "2026-04-18T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/beatmotion"
@@ -4631,7 +4673,7 @@
         "s_32090bfb480dd8f70395a5e0"
       ],
       "firstSeen": "2026-12-13T04:36:30.829Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "273c1155a1402ca6bf1860d0",
       "analysisStatus": "pending",
       "signals": [
@@ -4643,9 +4685,9 @@
           "title": "search-visibility.ai",
           "description": "AI Search Visibility Checker & Tracker for Your Brand : The AI visibility checker that tracks how ChatGPT, Claude, Gemini, Perplexity & 9+ AI models mention your brand. Monitor competitors, track rank",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-13T04:36:30.829Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 346,
@@ -4654,7 +4696,7 @@
             "growth30d": -7.9787234042553195,
             "profitMarginReported": 99,
             "foundedAt": "2025-12-03T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "whop",
             "sourceUrl": "https://trustmrr.com/startup/search-visibility-ai"
@@ -4721,7 +4763,7 @@
         "s_a7fdee32785327c4b2de08f4"
       ],
       "firstSeen": "2026-12-21T15:39:51.151Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "04ec5daa4bd6c2aeca80316e",
       "analysisStatus": "pending",
       "signals": [
@@ -4733,18 +4775,18 @@
           "title": "Podcasts To Text",
           "description": "Paste a Spotify, Apple Podcasts, YouTube, TikTok or RSS link and get a transcript with speaker labels and timestamps. Free for episodes up to 30 minutes.",
           "category": "Consumer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-21T15:39:51.151Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 1409.76,
+            "last30DaysUsd": 1342.76,
             "mrrUsd": 1406.61,
             "totalUsd": 11854.341579187458,
-            "growth30d": -10.834503434404787,
+            "growth30d": -16.860054734808617,
             "profitMarginReported": 92,
             "foundedAt": "2025-10-20T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/podcasts-to-text"
@@ -4766,7 +4808,7 @@
         "s_c5cd1a0fbfb103c4bc2a0369"
       ],
       "firstSeen": "2026-12-15T14:03:45.425Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "eb61c624946f0b6bdc2c8e3b",
       "analysisStatus": "ready",
       "lastAttemptAt": "2026-12-19T05:25:09.132Z",
@@ -4823,18 +4865,18 @@
           "title": "Car Dealer Tracker",
           "description": "Car Dealer Tracker is a profitable, 100% organically grown B2B SaaS (iOS, Android & Web) for independent car dealers and car flippers. Track vehicle inventory, auction/recon expenses, real net profit",
           "category": "SaaS",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-15T14:03:45.425Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 2507.47,
-            "mrrUsd": 1818.96,
-            "totalUsd": 11532.71,
-            "growth30d": -1.6466296652218764,
+            "last30DaysUsd": 2538.9,
+            "mrrUsd": 1835.4,
+            "totalUsd": 11564.14,
+            "growth30d": -0.41381474435659754,
             "profitMarginReported": 85,
             "foundedAt": "2025-07-02T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/car-dealer-tracker"
@@ -4856,7 +4898,7 @@
         "s_0dfd73f76f89121f544fee19"
       ],
       "firstSeen": "2026-11-27T01:47:23.699Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "434d2e10eae4a6241757558c",
       "analysisStatus": "pending",
       "signals": [
@@ -4868,9 +4910,9 @@
           "title": "GetDates.ai",
           "description": "Premium AI dating photos that get you more dates",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-11-27T01:47:23.699Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 116,
@@ -4879,7 +4921,7 @@
             "growth30d": -77.9467680608365,
             "profitMarginReported": 90,
             "foundedAt": "2025-06-18T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/getdates-ai"
@@ -4946,7 +4988,7 @@
         "s_2aa0807baa5f380c05b96a01"
       ],
       "firstSeen": "2026-12-07T08:27:28.502Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "d74a9c34a989f39dbced7e23",
       "analysisStatus": "pending",
       "signals": [
@@ -4958,18 +5000,18 @@
           "title": "Facecam AI",
           "description": "Browser-based real-time AI studio: live face swap on Zoom, Google Meet, Discord and OBS, real-time voice changer, live AI filters, avatars and voice generators. No download: runs on the site and as a",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-07T08:27:28.502Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 6712.92,
-            "mrrUsd": 7404.95,
-            "totalUsd": 21447.47,
-            "growth30d": -12.580794933460075,
+            "last30DaysUsd": 6467.9,
+            "mrrUsd": 7348.03,
+            "totalUsd": 21532.45,
+            "growth30d": -17.68210461712431,
             "profitMarginReported": 83,
             "foundedAt": "2024-09-05T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/facecam-ai"
@@ -5037,7 +5079,7 @@
         "s_4afb5294a7bc421725410bef"
       ],
       "firstSeen": "2026-11-18T14:45:22.469Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "7ee44207e3c1927185c5996b",
       "analysisStatus": "pending",
       "signals": [
@@ -5074,18 +5116,18 @@
           "title": "Rubix Bulk Price Editor",
           "description": "Rubix Bulk Price Editor is a Built For Shopify certified app trusted by merchants managing large catalogs, frequent promotions, and international stores. Update thousands of product prices, compare-at",
           "category": "SaaS",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-11-24T16:40:49.179Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 4404.9,
-            "mrrUsd": 3787.55,
-            "totalUsd": 35583.45,
-            "growth30d": -0.3718329737138637,
+            "last30DaysUsd": 4262.94,
+            "mrrUsd": 3789.5,
+            "totalUsd": 35659.79,
+            "growth30d": -6.361284030453309,
             "profitMarginReported": 95,
             "foundedAt": "2020-06-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "shopify_app",
             "sourceUrl": "https://trustmrr.com/startup/rubix-bulk-price-editor"
@@ -5242,7 +5284,7 @@
         "s_d1f95f29a880b2135dada06d"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "5f1cfaf158bbad85fb80b25f",
       "analysisStatus": "pending",
       "signals": [
@@ -5254,18 +5296,18 @@
           "title": "SUPERSTORE SEVEN TECHNOLOGY SOL LLP",
           "description": "Dynamic QR Code Generator, Short links and Branded Pages",
           "category": "Developer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 3601.0671063159793,
-            "mrrUsd": 3082.48,
-            "totalUsd": 20067.509118939775,
-            "growth30d": -33.015975429475326,
+            "last30DaysUsd": 3529.8890922108935,
+            "mrrUsd": 3090.2,
+            "totalUsd": 20067.612275135933,
+            "growth30d": -33.56938564024837,
             "profitMarginReported": 70,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "dodopayment",
             "sourceUrl": "https://trustmrr.com/startup/superstore-seven-technology-sol-llp"
@@ -5274,6 +5316,51 @@
       ],
       "momentum": 0,
       "velocity": 0,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
+      "id": "p_908d47913efbce65da45338d",
+      "title": "Krilliard",
+      "category": "Other",
+      "signalIds": [
+        "s_e135d9eccd5075819598f5e1"
+      ],
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "23071e81a6a0e1468c5e95cf",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_e135d9eccd5075819598f5e1",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/stealth-company-137",
+          "productUrl": "https://krilliard.io/",
+          "title": "Krilliard",
+          "description": "Originally a norwegian version of krillion but have started making it for multiple other european countries in their language, big potential in this. Only running on google seo right now. Made exactly",
+          "category": "Other",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 2196.6582014959577,
+            "mrrUsd": 0,
+            "totalUsd": 2196.6582014959577,
+            "growth30d": 0,
+            "profitMarginReported": 97,
+            "foundedAt": null,
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": null,
+            "paymentProvider": "dodopayment",
+            "sourceUrl": "https://trustmrr.com/startup/stealth-company-137"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -5557,7 +5644,7 @@
         "s_92a72aefa090f1e426b4e472"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "a7f00a471280e029fd77ea02",
       "analysisStatus": "pending",
       "signals": [
@@ -5569,9 +5656,9 @@
           "title": "Lucyd: Control Your Dreams",
           "description": "A science-based iPhone app that helps people learn to lucid dream with nightly audio cues, daytime reality checks, and a dream journal.",
           "category": "Consumer",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 465.48,
@@ -5580,7 +5667,7 @@
             "growth30d": -7.082401788565947,
             "profitMarginReported": 100,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "revenuecat",
             "sourceUrl": "https://trustmrr.com/startup/lucyd-control-your-dreams"
@@ -5865,6 +5952,51 @@
       "confidence": "low"
     },
     {
+      "id": "p_14100a1934763132d2cfbffc",
+      "title": "DOFOTT",
+      "category": "Other",
+      "signalIds": [
+        "s_596099d25a30f163d1be47c2"
+      ],
+      "firstSeen": "2026-10-08T22:37:25.276Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "eb24b01284b88ee548b30f77",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_596099d25a30f163d1be47c2",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/dofott",
+          "productUrl": "https://dofott.com/",
+          "title": "DOFOTT",
+          "description": "Automatic travel time for Google Calendar. DOFOTT puts the real trip from Google Maps before and after every event with a location, there and back, by car, transit, bike or on foot. Set your address o",
+          "category": "Other",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
+          "firstSeen": "2026-10-08T22:37:25.276Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 38.88,
+            "mrrUsd": 15,
+            "totalUsd": 222.23000000000002,
+            "growth30d": -49.78690430065866,
+            "profitMarginReported": 0,
+            "foundedAt": "2026-09-09T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": null,
+            "paymentProvider": "polar",
+            "sourceUrl": "https://trustmrr.com/startup/dofott"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": 0,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
       "id": "p_113ba36b0551813ee1aed687",
       "title": "FlirtyQ",
       "category": "AI",
@@ -5962,7 +6094,7 @@
         "s_031da5e53daa7ba6d4842747"
       ],
       "firstSeen": "2026-12-29T20:05:05.546Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "afca866ae6783947bbf31bff",
       "analysisStatus": "pending",
       "signals": [
@@ -5974,9 +6106,9 @@
           "title": "Founder Sim : Startup Game",
           "description": "Founder Sim is a startup simulation game for iOS and Android where players run their own company and make the decisions a founder faces. It includes Story Mode and Fairytale Mode, and is available in",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-29T20:05:05.546Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 62.886450329231266,
@@ -5985,7 +6117,7 @@
             "growth30d": -66.11262904522094,
             "profitMarginReported": 100,
             "foundedAt": "2026-04-01T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "appstore",
             "sourceUrl": "https://trustmrr.com/startup/founder-sim-startup-game"
@@ -6007,7 +6139,7 @@
         "s_3ba64d9e18f0b1e431dac9c4"
       ],
       "firstSeen": "2026-12-31T06:39:25.067Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "c0408f97045b9e75630d40f7",
       "analysisStatus": "pending",
       "signals": [
@@ -6019,9 +6151,9 @@
           "title": "Piknova",
           "description": "Piknova is a free image toolkit that runs in your browser with a full image editor and small tools like merge, split, resize, compress, convert, remove backgrounds, and turn videos into GIFs. Your ima",
           "category": "SaaS",
-          "publishedAt": "2026-12-31T06:39:25.261Z",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
           "firstSeen": "2026-12-31T06:39:25.067Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 8.533901670049294,
@@ -6030,10 +6162,55 @@
             "growth30d": 0,
             "profitMarginReported": 85,
             "foundedAt": "2026-01-13T00:00:00.000Z",
-            "observedAt": "2026-12-31T06:39:25.261Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
             "syncedAt": null,
             "paymentProvider": "dodopayment",
             "sourceUrl": "https://trustmrr.com/startup/piknova"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": 0,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
+      "id": "p_b072522c3880abd13c95e530",
+      "title": "Hovrlay",
+      "category": "AI",
+      "signalIds": [
+        "s_f202cd5af47afcb249554ae6"
+      ],
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "8295ba3160316a31368c591a",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_f202cd5af47afcb249554ae6",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/razorpay-business-38",
+          "productUrl": "https://hovrlay.com/",
+          "title": "Hovrlay",
+          "description": "Real-time AI for meetings, calls and interviews.",
+          "category": "AI",
+          "publishedAt": "2026-12-31T19:57:31.897Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 10.652986890961209,
+            "mrrUsd": 0,
+            "totalUsd": 175.95023393479477,
+            "growth30d": -75,
+            "profitMarginReported": 60,
+            "foundedAt": "2025-12-01T00:00:00.000Z",
+            "observedAt": "2026-12-31T19:57:31.897Z",
+            "syncedAt": null,
+            "paymentProvider": "razorpay",
+            "sourceUrl": "https://trustmrr.com/startup/razorpay-business-38"
           }
         }
       ],
@@ -6135,6 +6312,51 @@
       "confidence": "low"
     },
     {
+      "id": "p_84c03d490d75e9de1e0b9cc5",
+      "title": "Social Parse",
+      "category": "AI",
+      "signalIds": [
+        "s_aa6c24296c05e0f2398e0c16"
+      ],
+      "firstSeen": "2026-12-31T19:57:31.686Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "3e076aad836090b9696044b4",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_aa6c24296c05e0f2398e0c16",
+          "source": "trustmrr",
+          "url": "https://trustmrr.com/startup/social-parse",
+          "productUrl": "https://socialparse.dev/",
+          "title": "Social Parse",
+          "description": "Social Parse gives developers and AI agents public social media data as clean JSON. One API key covers 12 platforms, including Instagram, TikTok, YouTube, Reddit, X and LinkedIn, with 160+ endpoints f",
+          "category": "AI",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
+          "engagement": 0,
+          "revenue": {
+            "last30DaysUsd": 90.69878520896582,
+            "mrrUsd": 0,
+            "totalUsd": 99.69878520896582,
+            "growth30d": 907.7642800996202,
+            "profitMarginReported": null,
+            "foundedAt": null,
+            "observedAt": "2026-12-31T19:57:31.887Z",
+            "syncedAt": null,
+            "paymentProvider": "dodopayment",
+            "sourceUrl": "https://trustmrr.com/startup/social-parse"
+          }
+        }
+      ],
+      "momentum": 0,
+      "velocity": null,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
       "id": "p_6af0fb7b6882bdaf943f0d07",
       "title": "UGC Radar",
       "category": "Consumer",
@@ -6142,7 +6364,7 @@
         "s_85874002906680c9f44734ad"
       ],
       "firstSeen": "2026-12-27T22:25:31.803Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "e3a069a6a49389f1839da459",
       "analysisStatus": "pending",
       "signals": [
@@ -6154,9 +6376,9 @@
           "title": "UGC Radar",
           "description": "UGC Radar tracks competitor UGC across TikTok, Instagram and YouTube. We monitor 5000+ apps and 25k creators every day and surface viral formats within 2 hours of posting. App teams and agencies use i",
           "category": "Consumer",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-27T22:25:31.803Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 85.69185212178868,
@@ -6165,7 +6387,7 @@
             "growth30d": 55646.61308651816,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "razorpay",
             "sourceUrl": "https://trustmrr.com/startup/ugcradar"
@@ -6412,7 +6634,7 @@
         "s_9a733fc30a058292e25d5dfe"
       ],
       "firstSeen": "2026-12-26T13:20:28.519Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "766818f2d99ada3f89d65a5f",
       "analysisStatus": "pending",
       "signals": [
@@ -6424,9 +6646,9 @@
           "title": "HUMANISE",
           "description": "ot an essay to finish? A paragraph that just doesn't sound right? HUMANISE helps turn awkward, robotic writing into clear, natural-sounding text. Less overthinking, better writing, and words that actu",
           "category": "Other",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-12-26T13:20:28.519Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 58,
@@ -6435,7 +6657,7 @@
             "growth30d": 8993.477511218982,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "dodopayment",
             "sourceUrl": "https://trustmrr.com/startup/humanise"
@@ -6444,51 +6666,6 @@
       ],
       "momentum": 0,
       "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_e06524724067170b6dfa9b7c",
-      "title": "Bulk Transcript",
-      "category": "Content",
-      "signalIds": [
-        "s_c53bec2cf801b5b38ef3dd62"
-      ],
-      "firstSeen": "2026-12-24T14:08:25.353Z",
-      "lastSeen": "2026-12-24T14:08:25.353Z",
-      "fingerprint": "b9a502e3df882d43c060a4d4",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_c53bec2cf801b5b38ef3dd62",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/bulktranscript-app",
-          "productUrl": "https://bulktranscript.app/",
-          "title": "Bulk Transcript",
-          "description": "Stop watching videos one by one just to study their scripts. Bulk Transcript turns up to 50 Reels, Shorts or TikToks into transcripts you can copy or download.",
-          "category": "Content",
-          "publishedAt": "2026-12-24T14:08:25.752Z",
-          "firstSeen": "2026-12-24T14:08:25.353Z",
-          "lastSeen": "2026-12-24T14:08:25.353Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 54.231698749674905,
-            "mrrUsd": 30,
-            "totalUsd": 54.231698749674905,
-            "growth30d": 0,
-            "profitMarginReported": null,
-            "foundedAt": null,
-            "observedAt": "2026-12-24T14:08:25.752Z",
-            "syncedAt": null,
-            "paymentProvider": "dodopayment",
-            "sourceUrl": "https://trustmrr.com/startup/bulktranscript-app"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -6637,7 +6814,7 @@
         "s_76ba086b8619ae18f7b4194c"
       ],
       "firstSeen": "2026-10-28T17:34:23.306Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "996a0ec6e0354b2268510777",
       "analysisStatus": "pending",
       "signals": [
@@ -6649,9 +6826,9 @@
           "title": "RankHabit",
           "description": "RankHabit is an AI SEO blog tool. It plans a month of keywords for your site, writes fact-checked articles with real sources, images and internal links, and auto-publishes them to WordPress or your ow",
           "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
           "firstSeen": "2026-10-28T17:34:23.306Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
             "last30DaysUsd": 52.74,
@@ -6660,7 +6837,7 @@
             "growth30d": 742249513585999700,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
             "paymentProvider": "stripe",
             "sourceUrl": "https://trustmrr.com/startup/rankhabit"
@@ -6675,148 +6852,58 @@
       "confidence": "low"
     },
     {
-      "id": "p_facc1eb137e04ad526cc2786",
-      "title": "FlexiBoard",
-      "category": "AI",
+      "id": "p_097d9f721438e89ff8a2e8a2",
+      "title": "Show HN: Deadlock-free 3D assembly planner in WebGL for modular climbing frames",
+      "category": "Developer",
       "signalIds": [
-        "s_200c6a8185e3eff44cfe2178"
+        "s_723dc46da3500730d18838b5",
+        "s_822d1fa46596eff2569bead9"
       ],
-      "firstSeen": "2026-12-24T23:02:52.857Z",
-      "lastSeen": "2026-12-25T06:18:08.679Z",
-      "fingerprint": "24f44f12be8929f1bd3ab984",
+      "firstSeen": "2026-12-10T03:16:04.929Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
+      "fingerprint": "47e9d952b56fa8d1fb9a37ed",
       "analysisStatus": "pending",
       "signals": [
         {
-          "id": "s_200c6a8185e3eff44cfe2178",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/flexiboard",
-          "productUrl": "https://apps.apple.com/app/keyboard-shortcuts-flexiboard/id6504126669?uo=4",
-          "title": "FlexiBoard",
-          "description": "Access daily useful tools right from you iOS keyboard.",
-          "category": "AI",
-          "publishedAt": "2026-12-25T06:18:08.909Z",
-          "firstSeen": "2026-12-24T23:02:52.857Z",
-          "lastSeen": "2026-12-25T06:18:08.679Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 45.42,
-            "mrrUsd": 60.5,
-            "totalUsd": 5976.91,
-            "growth30d": -57.71737106684044,
-            "profitMarginReported": null,
-            "foundedAt": null,
-            "observedAt": "2026-12-25T06:18:08.909Z",
-            "syncedAt": null,
-            "paymentProvider": "revenuecat",
-            "sourceUrl": "https://trustmrr.com/startup/flexiboard"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_771a970573a945e45b43d348",
-      "title": "Thumbdesk",
-      "category": "AI",
-      "signalIds": [
-        "s_466c825eed506f6a60fd01e1"
-      ],
-      "firstSeen": "2026-11-05T13:40:40.279Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
-      "fingerprint": "59492314d7c68eddc65c231a",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_466c825eed506f6a60fd01e1",
-          "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/thumbdesk",
-          "productUrl": "https://thumbdesk.com/",
-          "title": "Thumbdesk",
-          "description": "A terminal is never enough when you’re away from your desk. Thumbdesk gives you the terminal, screen, files and live stats of your Mac, PC, Linux boxes and servers, on your phone. Pair with a QR code.",
-          "category": "AI",
-          "publishedAt": "2026-12-31T06:39:25.253Z",
-          "firstSeen": "2026-11-05T13:40:40.279Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
-          "engagement": 0,
-          "revenue": {
-            "last30DaysUsd": 40.1,
-            "mrrUsd": 7.17,
-            "totalUsd": 89.9,
-            "growth30d": 36354.545454545456,
-            "profitMarginReported": null,
-            "foundedAt": null,
-            "observedAt": "2026-12-31T06:39:25.253Z",
-            "syncedAt": null,
-            "paymentProvider": "revenuecat",
-            "sourceUrl": "https://trustmrr.com/startup/thumbdesk"
-          }
-        }
-      ],
-      "momentum": 0,
-      "velocity": 0,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
-      "id": "p_1b60c89a7e6a1f959b124dbf",
-      "title": "Show HN: Newly Startup – Discover emerging startups, SaaS and AI tools",
-      "category": "AI",
-      "signalIds": [
-        "s_983adad77136322b5205ef3c",
-        "s_d7bf2baeed45c28313eacf6b"
-      ],
-      "firstSeen": "2026-11-14T03:56:11.604Z",
-      "lastSeen": "2026-12-30T06:43:12.906Z",
-      "fingerprint": "73e48c1b30fa784daa0d039a",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_983adad77136322b5205ef3c",
+          "id": "s_723dc46da3500730d18838b5",
           "source": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50487027",
-          "productUrl": "https://newlystartup.com/",
-          "title": "Show HN: Newly Startup – Discover emerging startups, SaaS and AI tools",
+          "url": "https://news.ycombinator.com/item?id=50829595",
+          "productUrl": "https://qframe3d.com/en",
+          "title": "Show HN: Deadlock-free 3D assembly planner in WebGL for modular climbing frames",
           "description": "",
-          "category": "AI",
-          "publishedAt": "2026-11-13T17:45:12.000Z",
-          "firstSeen": "2026-11-14T03:56:11.604Z",
-          "lastSeen": "2026-11-14T03:56:11.604Z",
-          "engagement": 1
+          "category": "Developer",
+          "publishedAt": "2026-12-09T22:00:11.000Z",
+          "firstSeen": "2026-12-10T03:16:04.929Z",
+          "lastSeen": "2026-12-10T03:16:04.929Z",
+          "engagement": 2
         },
         {
-          "id": "s_d7bf2baeed45c28313eacf6b",
+          "id": "s_822d1fa46596eff2569bead9",
           "source": "trustmrr",
-          "url": "https://trustmrr.com/startup/newlystartup",
-          "productUrl": "https://newlystartup.com/",
-          "title": "Newly Startup",
-          "description": "Launch Today. Get two DR 40+ Backlinks.",
-          "category": "Other",
-          "publishedAt": "2026-12-30T06:43:13.074Z",
-          "firstSeen": "2026-12-29T20:05:05.546Z",
-          "lastSeen": "2026-12-30T06:43:12.906Z",
+          "url": "https://trustmrr.com/startup/qframe-3d-jahres-vip-365-tage-fr-hbucher-inkl-mwst",
+          "productUrl": "https://qframe3d.com/en",
+          "title": "QFrame 3D Jahres-VIP 365 Tage (Frühbucher, inkl. MwSt.)",
+          "description": "365 Tage Vollzugang zu allen QFrame 3D-Modellen, interaktiven Bauschritten, Smart-Builder und wöchentlichen Originalmodellen. Endpreis inkl. MwSt.",
+          "category": "AI",
+          "publishedAt": "2026-12-31T19:57:31.887Z",
+          "firstSeen": "2026-12-31T19:57:31.686Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 0,
           "revenue": {
-            "last30DaysUsd": 39.97,
+            "last30DaysUsd": 47.249129718724255,
             "mrrUsd": 0,
-            "totalUsd": 49.959999999999994,
-            "growth30d": 300.10010010010006,
+            "totalUsd": 47.249129718724255,
+            "growth30d": 0,
             "profitMarginReported": null,
             "foundedAt": null,
-            "observedAt": "2026-12-30T06:43:13.074Z",
+            "observedAt": "2026-12-31T19:57:31.887Z",
             "syncedAt": null,
-            "paymentProvider": "stripe",
-            "sourceUrl": "https://trustmrr.com/startup/newlystartup"
+            "paymentProvider": "creem",
+            "sourceUrl": "https://trustmrr.com/startup/qframe-3d-jahres-vip-365-tage-fr-hbucher-inkl-mwst"
           }
         }
       ],
-      "momentum": 24,
+      "momentum": 69,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -6849,7 +6936,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 64,
+      "momentum": 65,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -6864,7 +6951,7 @@
         "s_6fa3f928c5e0011fba143c09"
       ],
       "firstSeen": "2026-12-30T19:40:30.954Z",
-      "lastSeen": "2026-12-31T06:39:25.067Z",
+      "lastSeen": "2026-12-31T19:57:31.686Z",
       "fingerprint": "944a4a4df7eaa5f0a2031c65",
       "analysisStatus": "pending",
       "signals": [
@@ -6878,12 +6965,12 @@
           "category": "AI",
           "publishedAt": "2026-12-22T23:36:11.000Z",
           "firstSeen": "2026-12-30T19:40:30.954Z",
-          "lastSeen": "2026-12-31T06:39:25.067Z",
+          "lastSeen": "2026-12-31T19:57:31.686Z",
           "engagement": 574
         }
       ],
-      "momentum": 54,
-      "velocity": 1.9122725733090304,
+      "momentum": 46,
+      "velocity": 0.8647834246000137,
       "stage": "radar",
       "opportunityScore": null,
       "review": null,
@@ -6915,7 +7002,7 @@
           "engagement": 2
         }
       ],
-      "momentum": 87,
+      "momentum": 84,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -6948,7 +7035,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 65,
+      "momentum": 57,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -6981,7 +7068,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 52,
+      "momentum": 46,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7014,7 +7101,7 @@
           "engagement": 3
         }
       ],
-      "momentum": 83,
+      "momentum": 82,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7047,7 +7134,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 39,
+      "momentum": 35,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7080,7 +7167,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 38,
+      "momentum": 35,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7113,7 +7200,7 @@
           "engagement": 3
         }
       ],
-      "momentum": 80,
+      "momentum": 73,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7146,7 +7233,7 @@
           "engagement": 6
         }
       ],
-      "momentum": 88,
+      "momentum": 89,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7179,7 +7266,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 33,
+      "momentum": 31,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7245,7 +7332,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 32,
+      "momentum": 31,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7278,7 +7365,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 32,
+      "momentum": 30,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7311,7 +7398,7 @@
           "engagement": 1
         }
       ],
-      "momentum": 31,
+      "momentum": 30,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7344,7 +7431,7 @@
           "engagement": 2
         }
       ],
-      "momentum": 56,
+      "momentum": 58,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7377,7 +7464,7 @@
           "engagement": 2
         }
       ],
-      "momentum": 56,
+      "momentum": 57,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7509,7 +7596,7 @@
           "engagement": 15
         }
       ],
-      "momentum": 95,
+      "momentum": 96,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7542,7 +7629,7 @@
           "engagement": 8
         }
       ],
-      "momentum": 91,
+      "momentum": 92,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7595,39 +7682,6 @@
       "confidence": "low"
     },
     {
-      "id": "p_6309ae9f93eaeb288b0077c5",
-      "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-      "category": "AI",
-      "signalIds": [
-        "s_05debfd17bb19a2fa9ac2ac8"
-      ],
-      "firstSeen": "2026-12-22T00:45:11.147Z",
-      "lastSeen": "2026-12-22T00:45:11.147Z",
-      "fingerprint": "2cc69fcc84dfe4e771647951",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_05debfd17bb19a2fa9ac2ac8",
-          "source": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50997745",
-          "productUrl": "https://github.com/theogravity/white-whale",
-          "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-          "description": "I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an absurd amount of metrics so you can see exactly how it performs.<p>I wanted to answer one question: can someone with very limited knowledge of inference engines build one from scratch with frontier LLMs and outperform vLLM? With the help of Fable, Opus and Astra, I was able to.<p>Who knows if this will be possible again as there&#x27;s news that Anthropic is restricting use of their models for LLM-related work.<p>I also built some demos with it; see the showcase: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcase\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcas...</a><p>What it targets:<p>- 2x RTX PRO 6000 Blackwell<p>- 256 GB RAM; 192 GB and 128 GB configurations are supported (slower cold prompts)<p>- Anthropic, OpenAI and DeepSeek-compatible endpoints (I use it through LiteLLM with the Anthropic endpoint)<p>Results against the vLLM stack (same GPUs, same checkpoint, same prompts):<p>- Up to 2.2x faster decode (603 vs 276 tok&#x2F;s, one session at 32k context)<p>- 902 tok&#x2F;s with six sessions at once, and faster in all 30 decode tests (+25% to +118%)<p>- 400k-token context, six sessions: 687 vs 507 tok&#x2F;s (+36%)<p>- Cold prefill 3-9% faster (u",
-          "category": "AI",
-          "publishedAt": "2026-12-21T21:33:10.000Z",
-          "firstSeen": "2026-12-22T00:45:11.147Z",
-          "lastSeen": "2026-12-22T00:45:11.147Z",
-          "engagement": 2
-        }
-      ],
-      "momentum": 62,
-      "velocity": null,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
       "id": "p_c3254437b8bf0e9fb0f0aeea",
       "title": "Show HN: Aloud Library, read out loud for deeper focus",
       "category": "Other",
@@ -7653,7 +7707,40 @@
           "engagement": 2
         }
       ],
-      "momentum": 62,
+      "momentum": 64,
+      "velocity": null,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
+      "id": "p_6309ae9f93eaeb288b0077c5",
+      "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+      "category": "AI",
+      "signalIds": [
+        "s_05debfd17bb19a2fa9ac2ac8"
+      ],
+      "firstSeen": "2026-12-22T00:45:11.147Z",
+      "lastSeen": "2026-12-22T00:45:11.147Z",
+      "fingerprint": "2cc69fcc84dfe4e771647951",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_05debfd17bb19a2fa9ac2ac8",
+          "source": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50997745",
+          "productUrl": "https://github.com/theogravity/white-whale",
+          "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+          "description": "I have been working on a custom inference engine for the past month called White Whale.<p>It targets the same Diffbot EXL3 3bpw checkpoint of DeepSeek V4.1 Flash as my tuned vLLM stack (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-6000\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;deepseek-flash-v4.1-dual-rtx-...</a>), with the goal of outperforming it, and it is now ready for production use.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale</a><p>It is built from scratch in Rust and the latest CUDA, and it has a custom dashboard that reports an absurd amount of metrics so you can see exactly how it performs.<p>I wanted to answer one question: can someone with very limited knowledge of inference engines build one from scratch with frontier LLMs and outperform vLLM? With the help of Fable, Opus and Astra, I was able to.<p>Who knows if this will be possible again as there&#x27;s news that Anthropic is restricting use of their models for LLM-related work.<p>I also built some demos with it; see the showcase: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcase\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;theogravity&#x2F;white-whale&#x2F;tree&#x2F;main#showcas...</a><p>What it targets:<p>- 2x RTX PRO 6000 Blackwell<p>- 256 GB RAM; 192 GB and 128 GB configurations are supported (slower cold prompts)<p>- Anthropic, OpenAI and DeepSeek-compatible endpoints (I use it through LiteLLM with the Anthropic endpoint)<p>Results against the vLLM stack (same GPUs, same checkpoint, same prompts):<p>- Up to 2.2x faster decode (603 vs 276 tok&#x2F;s, one session at 32k context)<p>- 902 tok&#x2F;s with six sessions at once, and faster in all 30 decode tests (+25% to +118%)<p>- 400k-token context, six sessions: 687 vs 507 tok&#x2F;s (+36%)<p>- Cold prefill 3-9% faster (u",
+          "category": "AI",
+          "publishedAt": "2026-12-21T21:33:10.000Z",
+          "firstSeen": "2026-12-22T00:45:11.147Z",
+          "lastSeen": "2026-12-22T00:45:11.147Z",
+          "engagement": 2
+        }
+      ],
+      "momentum": 63,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
@@ -7727,39 +7814,6 @@
       "confidence": "low"
     },
     {
-      "id": "p_47df571cbdbdc3dc91646126",
-      "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
-      "category": "Other",
-      "signalIds": [
-        "s_2214eccc79f8c9bfe8d5243b"
-      ],
-      "firstSeen": "2026-12-21T05:51:13.850Z",
-      "lastSeen": "2026-12-21T05:51:13.850Z",
-      "fingerprint": "a1398321cdee78304894f29e",
-      "analysisStatus": "pending",
-      "signals": [
-        {
-          "id": "s_2214eccc79f8c9bfe8d5243b",
-          "source": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50982722",
-          "productUrl": "https://github.com/abdulbadii/elkirtasse-Qt6",
-          "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
-          "description": "El-Qirtasse in Qt6\ncan immediately be modified to develop it, get improved",
-          "category": "Other",
-          "publishedAt": "2026-12-20T22:45:43.000Z",
-          "firstSeen": "2026-12-21T05:51:13.850Z",
-          "lastSeen": "2026-12-21T05:51:13.850Z",
-          "engagement": 2
-        }
-      ],
-      "momentum": 63,
-      "velocity": null,
-      "stage": "radar",
-      "opportunityScore": null,
-      "review": null,
-      "confidence": "low"
-    },
-    {
       "id": "p_ebc951d2ee05b267e6563af8",
       "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
       "category": "AI",
@@ -7785,7 +7839,40 @@
           "engagement": 2
         }
       ],
-      "momentum": 62,
+      "momentum": 64,
+      "velocity": null,
+      "stage": "radar",
+      "opportunityScore": null,
+      "review": null,
+      "confidence": "low"
+    },
+    {
+      "id": "p_47df571cbdbdc3dc91646126",
+      "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
+      "category": "Other",
+      "signalIds": [
+        "s_2214eccc79f8c9bfe8d5243b"
+      ],
+      "firstSeen": "2026-12-21T05:51:13.850Z",
+      "lastSeen": "2026-12-21T05:51:13.850Z",
+      "fingerprint": "a1398321cdee78304894f29e",
+      "analysisStatus": "pending",
+      "signals": [
+        {
+          "id": "s_2214eccc79f8c9bfe8d5243b",
+          "source": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50982722",
+          "productUrl": "https://github.com/abdulbadii/elkirtasse-Qt6",
+          "title": "Show HN: Islamic knowledge digital libraries viewer/reader. Renew",
+          "description": "El-Qirtasse in Qt6\ncan immediately be modified to develop it, get improved",
+          "category": "Other",
+          "publishedAt": "2026-12-20T22:45:43.000Z",
+          "firstSeen": "2026-12-21T05:51:13.850Z",
+          "lastSeen": "2026-12-21T05:51:13.850Z",
+          "engagement": 2
+        }
+      ],
+      "momentum": 64,
       "velocity": null,
       "stage": "radar",
       "opportunityScore": null,
